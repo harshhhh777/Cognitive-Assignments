@@ -1,0 +1,13 @@
+Ticket_ID,Ticket_Text
+T01,Server is running slowly after restarting the system. It works on another computer.
+T02,See https://lms.thapar.edu/help for details.
+T03,The projector keeps disconnecting. It works on another computer.
+T04,Re-installing didn't help; log-in still fails!
+T05,The email keeps asking for login. Please resolve it.
+T06,I am unable to use the Matlab on my laptop. I don't know what changed.
+T07,Python 3.12 was installed yesterday.
+T08,I reinstalled the password when I use mobile hotspot. It works on another computer.
+T09,The LMS was working yesterday. Please help.
+T10,The VPN keeps asking for login. I have tried several times!
+T11,The server is running slowly. Is there another solution?
+T12,The printer won't print; it isn't jammed.
